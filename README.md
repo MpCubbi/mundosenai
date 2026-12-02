@@ -125,7 +125,8 @@ Projeto desenvolvido por estudantes do SENAI:
 - Igor
 - Pedro Gabriel
 - João Henrique
-- Mateus
+- Mateus Pala
+- Mateus Guimarães
 
 **Instituição:** SENAI
 **Evento:** Mundo SENAI
