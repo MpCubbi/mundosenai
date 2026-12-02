@@ -83,6 +83,12 @@ A utilização de ferramentas como Claude e Vercel v0 permitiu experimentar o de
 
 Essa experiência ajudou a compreender melhor as possibilidades dessas ferramentas, mas também a importância da orientação humana durante o processo. Gerar uma interface não significa necessariamente construir uma boa interface: é preciso analisar, testar, corrigir e avaliar o resultado.
 
+### Relato de um participante
+
+> "Achei a apresentação bem interessante, principalmente a parte em que a gente podia mexer no site e ver as mudanças acontecendo na hora. Antes eu não tinha muita noção de que detalhes como cores, letras e espaçamento podiam fazer tanta diferença. Foi uma forma legal de aprender porque a gente não ficou só ouvindo a explicação, também pôde colocar a mão na massa. No final, consegui entender melhor o que é Front-end e por que ele é tão importante."
+
+**Bruno Miguel — 1º Alfa**
+
 ### Impacto na minha formação
 
 Considero que a participação no Mundo SENAI contribuiu para minha formação acadêmica e para a maneira como enxergo o aprendizado em tecnologia.
