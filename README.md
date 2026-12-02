@@ -131,8 +131,3 @@ Projeto desenvolvido por estudantes do SENAI:
 **Evento:** Mundo SENAI
 
 ---
-
-\<p align="center">
-&#x20; Desenvolvido como uma experiência educativa sobre desenvolvimento Front-end e experiência do usuário.
-\</p>
-
