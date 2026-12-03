@@ -3,6 +3,8 @@
 > Uma experiência interativa sobre Front-end, UI/UX e acessibilidade, desenvolvida para o Mundo SENAI.
 
 <img src="./assets/equipe.jpg" height="400" alt="Equipe de apresentação do Mundo SENAI">
+<img src="./assets/apresentacao1.jpg" height="400" alt="Equipe de apresentação do Mundo SENAI">
+<img src="./assets/apresentacao2.jpg" height="400" alt="Equipe de apresentação do Mundo SENAI">
 
 https://v0-frontshit.vercel.app/
 
